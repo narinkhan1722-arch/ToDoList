@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pro Todo App</title>
+  <link rel="stylesheet" href="todolist.css"/>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="top">
+    <h1>Tasks</h1>
+    <button id="theme">🌙</button>
+  </div>
+
+  <input id="search" placeholder="Search tasks..." />
+
+  <div class="form">
+
+    <input id="taskInput" placeholder="New task..." />
+
+    <select id="category">
+      <option>General</option>
+      <option>Work</option>
+      <option>Study</option>
+      <option>Personal</option>
+    </select>
+
+    <select id="priority">
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+
+    <input type="date" id="dueDate"/>
+
+    <button id="addBtn">Add</button>
+
+  </div>
+
+  <ul id="list"></ul>
+
+<audio id="doneSound" src="https://www.soundjay.com/buttons/sounds/button-09.mp3"></audio>
+
+  <div class="footer">
+    <span id="count">0 tasks</span>
+    <button id="clear">Clear All</button>
+  </div>
+
+</div>
+
+<script src="todolist.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.signup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  min-width: 100vw;
+  background: #161623;
+}
+
+.title {
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  min-width: 100vw;
+  gap: 20px;
+}
+
+.form input {
+  width: 300px;
+  height: 30px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  background: #333353;
+  color: #fff;
+  font-size: 1em;
+}
+
+button {
+  width: 150px;
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  background: #606097;
+  color: #fff;
+  font-size: 1em;
+}
+
+p {
+  color: #fff;
+}

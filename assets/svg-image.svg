@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+    <!-- Shadow -->
+    <rect x="76" y="68" width="360" height="400" rx="24" fill="#D9D9D9"/>
+
+    <!-- Notepad -->
+    <rect x="60" y="52" width="360" height="400" rx="24" fill="#FFD54F"/>
+
+    <!-- Binding -->
+    <rect x="60" y="52" width="360" height="48" rx="24" fill="#FFA000"/>
+
+    <!-- Note lines -->
+    <line x1="110" y1="150" x2="350" y2="150" stroke="#555" stroke-width="12" stroke-linecap="round"/>
+    <line x1="110" y1="210" x2="350" y2="210" stroke="#555" stroke-width="12" stroke-linecap="round"/>
+    <line x1="110" y1="270" x2="320" y2="270" stroke="#555" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Pencil -->
+    <g transform="translate(270,300) rotate(-35)">
+        <rect x="0" y="0" width="180" height="28" rx="8" fill="#FFC107"/>
+        <rect x="145" y="0" width="35" height="28" fill="#E57373"/>
+        <polygon points="180,0 220,14 180,28" fill="#D7CCC8"/>
+        <polygon points="208,10 220,14 208,18" fill="#333"/>
+    </g>
+</svg>
